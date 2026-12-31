@@ -4,3 +4,4 @@ packages:
   - 'packages/plugins/*'
   - 'packages/integrations/*'
   - 'packages/platforms/*'
+trustLockfile: true
